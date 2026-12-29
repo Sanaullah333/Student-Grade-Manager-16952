@@ -60,6 +60,7 @@ string ask(const string& label) {
 
 int main() {
     GradeBook book;
+    cout << "=== Student Grade Manager (Sanaullah - 16952) ===\n";
     while (cin) {
         string choice = ask("1.Add 2.Search 3.Average 4.Exit: ");
         try {
